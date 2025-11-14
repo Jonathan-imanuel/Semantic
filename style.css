@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+/* Cover Hijau */
+.cover {
+  background: linear-gradient(145deg, #0f8f47, #0ca052, #0dbd5f);
+  padding: 60px 20px;
+  color: white;
+  text-align: center;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.logo-cover {
+  width: 140px;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+.cover h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.cover p {
+  margin: 6px 0 0;
+  font-size: 1.1rem;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #0b7d3c;
+  border-left: 6px solid #0dbd5f;
+  padding-left: 10px;
+}
+
+ul li {
+  margin: 8px 0;
+  font-size: 1.05rem;
+}
